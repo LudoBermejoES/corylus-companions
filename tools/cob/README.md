@@ -19,3 +19,7 @@ lidded). Every pose must keep an `eyes` value, or the face shows no eyes.
     .venv/bin/python tools/cob/build_layered.py <dir with master-flat.png and rig.json>
 
 Copy the resulting `layered/*.svg` into `packs/cob/parts/` and the four PNGs into `packs/cob/`.
+
+Last, frame the whole character (no crop, no fade) and render the PNGs from the shipped parts:
+
+    .venv/bin/python tools/reframe.py packs/cob 192

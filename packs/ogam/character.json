@@ -13,8 +13,8 @@
   },
   "renderer": "layered",
   "box": {
-    "w": 128,
-    "h": 128
+    "w": 184,
+    "h": 184
   },
   "preview": "preview.png",
   "sprites": {
@@ -33,12 +33,11 @@
   },
   "layered": {
     "viewBox": [
-      132,
-      40,
-      760,
-      760
+      -46,
+      -32,
+      1108,
+      1108
     ],
-    "fadeBottom": 0.18,
     "parts": {
       "base": "parts/base.svg",
       "brow-l": "parts/brow-l.svg",

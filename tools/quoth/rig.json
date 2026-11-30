@@ -1,6 +1,7 @@
 {
- "viewBox": [152, 72, 720, 720],
- "fadeBottom": 0.1,
+ "viewBox": [-20, -10, 1064, 1064],
+ "fadeBottom": 0,
+ "box": 192,
  "emotions": {
   "neutral": {"brow": {"dy": -6, "inner_up": 4}, "eyes": "lidded", "mouth": "neutral"},
   "content": {"brow": {"dy": -10, "inner_up": 8}, "eyes": "happy", "mouth": "neutral", "tilt": 4},

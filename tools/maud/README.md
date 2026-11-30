@@ -27,3 +27,7 @@ harsh, and her rest face as calm and attentive, so:
     .venv/bin/python tools/maud/build_layered.py <dir with master-flat.png and rig.json>
 
 Copy the resulting `layered/*.svg` into `packs/maud/parts/` and the four PNGs into `packs/maud/`.
+
+Last, frame the whole character (no crop, no fade) and render the PNGs from the shipped parts:
+
+    .venv/bin/python tools/reframe.py packs/maud 192

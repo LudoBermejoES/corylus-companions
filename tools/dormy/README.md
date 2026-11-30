@@ -23,3 +23,7 @@ plus `idle.png`, `thinking.png`, `talking.png` (128 px) and `preview.png` (96 px
     .venv/bin/python tools/dormy/build_layered.py <dir with master-flat.png and rig.json>
 
 Copy the resulting `layered/*.svg` into `packs/dormy/parts/` and the four PNGs into `packs/dormy/`.
+
+Last, frame the whole character (no crop, no fade) and render the PNGs from the shipped parts:
+
+    .venv/bin/python tools/reframe.py packs/dormy 192

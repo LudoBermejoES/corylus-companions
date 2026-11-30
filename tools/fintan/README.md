@@ -24,3 +24,7 @@ plus `idle.png`, `thinking.png`, `talking.png` (128 px) and `preview.png` (96 px
     .venv/bin/python tools/fintan/build_layered.py <dir with master-flat.png and rig.json>
 
 Copy the resulting `layered/*.svg` into `packs/fintan/parts/` and the four PNGs into `packs/fintan/`.
+
+Last, frame the whole character (no crop, no fade) and render the PNGs from the shipped parts:
+
+    .venv/bin/python tools/reframe.py packs/fintan 192

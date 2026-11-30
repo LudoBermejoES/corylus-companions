@@ -1,5 +1,5 @@
 # Copies each built character into packs/<id>/ (parts + PNGs) and writes character.json.
-# Never touches lines.*.json.
+# Never touches lines.*.json. Then run reframe.py on each pack: it renders the PNGs at the full-art framing.
 import json, os, shutil, re
 R = "/mnt/c/code/corylus-companions"
 SPRITES = {"neutral": "idle.png", "content": "idle.png", "happy": "talking.png", "proud": "idle.png", "excited": "talking.png",
@@ -55,8 +55,8 @@ for cid, m in META.items():
     assert used <= set(kind("eyes")), used - set(kind("eyes"))
     pl, pr = PIVOTS[cid]
     c = {"schema": "corylus.character", "id": cid, "version": "1.0.0", "contract": 1, "name": m["name"], "blurb": m["blurb"],
-         "renderer": "layered", "box": {"w": 128, "h": 128}, "preview": "preview.png", "sprites": {"emotions": SPRITES},
-         "layered": {"viewBox": rig["viewBox"], "fadeBottom": rig["fadeBottom"],
+         "renderer": "layered", "box": {"w": rig["box"], "h": rig["box"]}, "preview": "preview.png", "sprites": {"emotions": SPRITES},
+         "layered": {"viewBox": rig["viewBox"],
                      "parts": {"base": "parts/base.svg", "brow-l": "parts/brow-l.svg", "brow-r": "parts/brow-r.svg"},
                      "pivots": {"brow-l": pl, "brow-r": pr, "body": [512, 960]},
                      "eyes": kind("eyes"), "mouths": kind("mouth"),

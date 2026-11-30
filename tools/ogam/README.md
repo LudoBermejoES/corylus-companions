@@ -10,3 +10,7 @@ sheet. The brows and lip are cut by colour inside region polygons; hand-drawn ov
     .venv/bin/python tools/ogam/build_layered.py <dir with master-flat.png and rig.json>
 
 Copy the resulting `layered/*.svg` into `packs/ogam/parts/`.
+
+Last, frame the whole character (no crop, no fade) and render the PNGs from the shipped parts:
+
+    .venv/bin/python tools/reframe.py packs/ogam 184
